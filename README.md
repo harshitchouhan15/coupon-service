@@ -46,4 +46,3 @@ The app follows a flat and simple structure to keep things clean and maintainabl
    npm run dev
    ```
 
-Simple as that! No over-engineering, just straightforward logic.
