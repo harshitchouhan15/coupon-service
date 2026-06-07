@@ -1,6 +1,6 @@
-# 🎫 Coupon Service
+# Coupon Service
 
-A simple and robust API for managing and applying discount coupons. This service is designed to be straightforward and easy to use.
+A simple and robust API for managing and applying discount coupons.
 
 ## 🛠 Tech Stack
 
@@ -13,7 +13,6 @@ A simple and robust API for managing and applying discount coupons. This service
 
 ## 🚀 How it Works
 
-The app follows a flat and simple structure to keep things clean and maintainable. Here's a quick look at what it does:
 
 1. **Create Coupons**: You can create coupons with specific rules (FLAT discount or PERCENTAGE based). You can also set a minimum cart value and an expiry date.
 2. **List All Coupons**: A simple way to see all your available coupons and their status.
